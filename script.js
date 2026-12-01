@@ -1,4 +1,4 @@
-const PRODUCTS={espi:{name:"Polo ESPI (turquesa)",price:35},salvavidas:{name:"Polo Salvavidas (rojo)",price:28}};
+const PRODUCTS={espi:{name:"Polo Universidad de la Vida (turquesa)",price:35},salvavidas:{name:"Polo Salvavidas (rojo)",price:28}};
 const WHATSAPP_NUMBER="51936086264";
 const cart={};
 const countEl=document.getElementById("cartCount"),itemsEl=document.getElementById("cartItems"),totalEl=document.getElementById("cartTotal"),checkout=document.getElementById("checkout");
