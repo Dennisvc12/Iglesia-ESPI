@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#078b91">
+  <meta name="description" content="Vestimenta ESPI: polos oficiales de Iglesia ESPI.">
+  <title>Vestimenta ESPI | Iglesia ESPI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#" aria-label="Iglesia ESPI - inicio">
+      <span class="brand-mark">E</span>
+      <span><b>IGLESIA ESPI</b><small>VESTIMENTA OFICIAL</small></span>
+    </a>
+    <button class="cart-tab" id="openCart" type="button">Mi carrito <span aria-hidden="true">🛒</span><b id="cartCount">0</b></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="eyebrow">TIENDA OFICIAL · IGLESIA ESPI</span>
+      <h1>Vestimenta ESPI</h1>
+      <p>Elige tu polo y realiza tu pedido fácilmente.</p>
+    </section>
+
+    <section class="catalog" aria-label="Catálogo de polos">
+      <article class="product-card">
+        <div class="product-image teal-bg">
+          <img class="full-product green-product" src="assets/polo-espi-original.webp" alt="Polo ESPI turquesa completo" loading="eager">
+        </div>
+        <div class="product-info">
+          <div class="product-heading">
+            <div><h2>Polo ESPI</h2><p>Turquesa · Cuello camisero</p></div>
+            <strong>S/ 35.00</strong>
+          </div>
+          <label class="size-label" for="size-espi">Selecciona tu talla</label>
+          <select class="size-select" id="size-espi" aria-label="Talla del Polo ESPI">
+            <option value="S">S</option><option value="M">M</option><option value="L">L</option><option value="XL">XL</option>
+          </select>
+          <button class="add-button" data-id="espi" data-size="size-espi" type="button">Agregar al carrito <span>＋</span></button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image red-bg">
+          <img class="full-product red-product" src="assets/polo-salvavidas-original.webp" alt="Polo Salvavidas completo: vista delantera y posterior" loading="eager">
+        </div>
+        <div class="product-info">
+          <div class="product-heading">
+            <div><h2>Polo Salvavidas</h2><p>Rojo · Estampado delantero y posterior</p></div>
+            <strong>S/ 28.00</strong>
+          </div>
+          <label class="size-label" for="size-salvavidas">Selecciona tu talla</label>
+          <select class="size-select" id="size-salvavidas" aria-label="Talla del Polo Salvavidas">
+            <option value="S">S</option><option value="M">M</option><option value="L">L</option><option value="XL">XL</option>
+          </select>
+          <button class="add-button" data-id="salvavidas" data-size="size-salvavidas" type="button">Agregar al carrito <span>＋</span></button>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-panel" id="cartPanel" aria-label="Carrito de compras" aria-hidden="true">
+    <div class="cart-heading">
+      <div><span class="eyebrow">TU PEDIDO</span><h2>Mi carrito</h2></div>
+      <button class="close-cart" id="closeCart" type="button" aria-label="Cerrar carrito">×</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-bottom">
+      <div class="total-row"><span>Total</span><strong id="cartTotal">S/ 0.00</strong></div>
+      <button class="checkout-button" id="checkout" type="button" disabled>Pagar por WhatsApp <span>↗</span></button>
+      <small>Tu pedido se enviará a Iglesia ESPI para coordinar la compra.</small>
+    </div>
+  </aside>
+
+  <footer><b>IGLESIA ESPI</b><span>Vestimenta ESPI</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
